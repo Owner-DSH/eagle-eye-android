@@ -1,0 +1,24 @@
+{
+  "name": "eagle-eye-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eagle Eye visual security assistant",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "node scripts/build.js",
+    "android:init": "npx cap add android",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/app": "^7.1.0",
+    "@capacitor/camera": "^7.0.2",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "serve": "^14.2.4"
+  }
+}

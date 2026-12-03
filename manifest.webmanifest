@@ -1,0 +1,9 @@
+{
+  "name": "Eagle Eye",
+  "short_name": "EagleEye",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05080d",
+  "theme_color": "#05080d",
+  "description": "Visual security monitoring and assistant prototype"
+}
